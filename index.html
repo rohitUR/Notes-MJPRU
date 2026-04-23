@@ -3,68 +3,61 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Topper Notes Hub</title>
+<title>Notes MJPRU</title>
 
 <style>
-body {
+body{
   margin:0;
-  font-family: 'Segoe UI', sans-serif;
-  background:#f8f9fc;
+  font-family:Arial;
+  background:#f4f7fb;
 }
 
-header {
+/* HERO */
+.hero{
   background:linear-gradient(135deg,#007bff,#00c6ff);
   color:white;
   padding:60px 20px;
   text-align:center;
 }
+.hero h1{font-size:36px;}
+.hero p{font-size:18px;}
 
-header h1 { font-size:40px; margin-bottom:10px; }
-header p { font-size:18px; }
-
-.cta-btn {
+.cta{
   background:#ffcc00;
-  color:black;
   padding:12px 25px;
   border:none;
   border-radius:25px;
   font-weight:bold;
   cursor:pointer;
-  margin-top:20px;
 }
 
-.section {
+/* SECTION */
+.section{
   padding:40px 20px;
   text-align:center;
 }
 
-.cards {
+/* CARDS */
+.cards{
   display:flex;
   flex-wrap:wrap;
   justify-content:center;
   gap:20px;
 }
 
-.card {
+.card{
   background:white;
-  width:280px;
+  width:260px;
   padding:20px;
   border-radius:15px;
   box-shadow:0 5px 15px rgba(0,0,0,0.1);
   transition:0.3s;
 }
+.card:hover{transform:translateY(-10px);}
 
-.card:hover {
-  transform:translateY(-10px);
-}
+.price{color:#007bff;font-size:22px;font-weight:bold;}
 
-.price {
-  font-size:22px;
-  color:#007bff;
-  font-weight:bold;
-}
-
-.buy-btn {
+.buy{
   background:green;
   color:white;
   padding:10px 20px;
@@ -73,90 +66,94 @@ header p { font-size:18px; }
   cursor:pointer;
 }
 
-.badge {
+.badge{
   background:red;
   color:white;
   padding:5px 10px;
-  border-radius:5px;
   font-size:12px;
+  border-radius:5px;
 }
 
-.testimonial {
+/* TESTIMONIAL */
+.testimonial{
   background:white;
-  padding:20px;
+  padding:15px;
   margin:10px auto;
   width:80%;
   border-radius:10px;
 }
 
-footer {
+/* FOOTER */
+footer{
   background:#222;
   color:white;
   padding:20px;
-  text-align:center;
 }
 </style>
+
 </head>
 
 <body>
 
-<header>
-  <h1>📚 Topper Notes Hub</h1>
-  <p>Score Better with Premium Handwritten Notes</p>
-  <button class="cta-btn" onclick="scrollToNotes()">Browse Notes</button>
-</header>
+<div class="hero">
+  <h1>📚 Notes MJPRU</h1>
+  <p>Score Better with Premium Notes</p>
+  <button class="cta" onclick="scrollNotes()">Browse Notes</button>
+</div>
 
-<section class="section">
+<div class="section">
   <h2>🔥 Why Students Love Us</h2>
-  <p>✔ Easy Language | ✔ Exam Focused | ✔ Instant Download</p>
-</section>
+  <p>✔ Affordable ✔ High Quality ✔ Instant Download</p>
+</div>
 
-<section class="section" id="notes">
+<div class="section" id="notes">
   <h2>📘 Popular Notes</h2>
 
   <div class="cards">
 
     <div class="card">
       <span class="badge">BEST SELLER</span>
-      <h3>Class 12 Chemistry</h3>
-      <p>Complete revision notes</p>
+      <h3>B.Tech Engineering Notes</h3>
+      <p>Exam focused notes</p>
+      <p><s>₹79</s></p>
       <p class="price">₹49</p>
-      <button class="buy-btn" onclick="buy()">Buy Now</button>
+      <button class="buy" onclick="buy()">Buy Now</button>
+      <p>⚡ Instant Download</p>
     </div>
 
     <div class="card">
-      <h3>B.Tech Engineering</h3>
-      <p>Important questions + notes</p>
-      <p class="price">₹99</p>
-      <button class="buy-btn" onclick="buy()">Buy Now</button>
+      <h3>UG Notes Pack</h3>
+      <p>All subjects covered</p>
+      <p><s>₹99</s></p>
+      <p class="price">₹59</p>
+      <button class="buy" onclick="buy()">Buy Now</button>
+      <p>⚡ Instant Download</p>
     </div>
 
   </div>
-</section>
+</div>
 
-<section class="section">
-  <h2>💬 What Students Say</h2>
+<div class="section">
+  <h2>💬 Student Reviews</h2>
+  <div class="testimonial">"Bhai exam me direct questions aaye!" ⭐⭐⭐⭐⭐</div>
+  <div class="testimonial">"Short aur useful notes!" ⭐⭐⭐⭐⭐</div>
+</div>
 
-  <div class="testimonial">"Bhai ye notes se mera exam clear ho gaya!" ⭐⭐⭐⭐⭐</div>
-  <div class="testimonial">"Short aur useful notes, mast hai!" ⭐⭐⭐⭐⭐</div>
-
-</section>
-
-<section class="section">
+<div class="section">
   <h2>⏳ Limited Time Offer</h2>
   <p>Buy now and boost your marks today!</p>
-</section>
+</div>
 
 <footer>
-  <p>© 2026 Topper Notes Hub</p>
+  <p>© 2026 Notes MJPRU</p>
 </footer>
 
 <script>
 function buy(){
-  window.location.href="https://rzp.io/l/abcd123"; // apna Razorpay link daal
+  alert("Payment system coming soon!");
 }
 
-function scrollToNotes(){
+function scrollNotes(){
   document.getElementById("notes").scrollIntoView({behavior:"smooth"});
 }
 </script>
